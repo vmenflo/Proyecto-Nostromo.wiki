@@ -1,6 +1,6 @@
 # 🎬 Nostromo
 
-Nostromo es una plataforma web que permite a los usuarios explorar funciones de cines independientes y comprar entradas online. El objetivo es apoyar al cine alternativo brindando una experiencia moderna, accesible y centralizada.
+Nostromo es una plataforma web que permite a los usuarios proyecciones de cines independientes y comprar entradas online. El objetivo es apoyar al cine alternativo brindando una experiencia moderna, accesible y centralizada.
 
 Este proyecto ha sido desarrollado como parte del Proyecto Integrado Final del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Web.
 
